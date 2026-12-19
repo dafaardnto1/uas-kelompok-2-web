@@ -2,6 +2,17 @@
   "name": "uas-kelompok-2-webstok",
   "version": "0.1.0",
   "private": true,
+  "description": "Anggota Kelompok:\r - Dafa Ardianto\r - Roni Kurnia\r - Miko\r - Naufal",
+  "homepage": "https://github.com/Roni-Kurnia/uas-kelompok-2-web#readme",
+  "bugs": {
+    "url": "https://github.com/Roni-Kurnia/uas-kelompok-2-web/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Roni-Kurnia/uas-kelompok-2-web.git"
+  },
+  "license": "ISC",
+  "author": "",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
